@@ -4,8 +4,8 @@
 **TO DO**
 
 ## Use case diagram
-**ADD DIAGRAM**
+![UseCaseDiagram_1_0](https://user-images.githubusercontent.com/61185190/76769299-8d376b80-679c-11ea-8698-90d604bf8474.JPG)
 
 ## Class diagram
-**ADD DIAGRAM**
+![ClassDiagram_1_0](https://user-images.githubusercontent.com/61185190/76769301-8dd00200-679c-11ea-9ae2-80f99df47b25.JPG)
 
