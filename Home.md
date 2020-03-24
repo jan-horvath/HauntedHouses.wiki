@@ -4,8 +4,9 @@
 **TO DO**
 
 ## Use case diagram
-![UseCaseDiagram_2_0](https://user-images.githubusercontent.com/61185190/77231039-a2473c80-6b98-11ea-8b0f-e7bc93ffdcd5.JPG)
+![UseCaseDiagram_3_0](https://user-images.githubusercontent.com/61185190/77449057-cf425c00-6df1-11ea-9c70-3bcc59c364a7.JPG)
 
 ## Class diagram
-![ClassDiagram_1_0](https://user-images.githubusercontent.com/61185190/76769301-8dd00200-679c-11ea-9ae2-80f99df47b25.JPG)
+![ClassDiagram_2_1](https://user-images.githubusercontent.com/61185190/77449060-cfdaf280-6df1-11ea-81b9-77c487ab3015.JPG)
+
 
