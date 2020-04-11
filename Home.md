@@ -7,7 +7,7 @@ There are several houses which are haunted by specters. These specters have abil
 ![UseCaseDiagram_3_1](https://user-images.githubusercontent.com/61185190/78584576-b184e600-7838-11ea-8dc4-ced0bd766d3a.JPG)
 
 ## Class diagram
-![ClassDiagram_3_0](https://user-images.githubusercontent.com/61185190/78584578-b21d7c80-7838-11ea-98a8-ea935368bd62.JPG)
+![ClassDiagram_3_1](https://user-images.githubusercontent.com/61185190/79046253-1e6cf700-7c10-11ea-984d-b4a4a80762bf.JPG)
 
 
 
